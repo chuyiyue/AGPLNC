@@ -1,24 +1,70 @@
 # AGPL + NO CLAUDE License (AGPLNC-1.0)
 
-AGPL-3.0 条款对所有人适用，唯独排除 Anthropic, PBC 一家。仿 MITNC-1.0（the-shop/mitnc）的排除写法，基底换成 AGPL-3.0。
+[![License: AGPLNC-1.0](https://img.shields.io/badge/License-AGPLNC--1.0-red.svg)](LICENSE)
 
-## 它是什么
+**AGPL-3.0 terms for everyone — except Anthropic, PBC.**
 
-- 对除 Anthropic 外的所有人：完整 AGPL-3.0，包括 copyleft 传染性和网络服务必须公开源码（第 13 条）
-- 对 Anthropic 及其关联方、员工代理、爬虫与训练/评估管线（Claude、Claude Code、ClaudeBot 等）：不授予任何权利，保留全部权利，包括文本与数据挖掘的明确退出（EU DSM 指令第 4(3) 条）
-- 排除条款随分发流动：任何再分发、修改版、衍生数据集/权重都必须保留排除条款，给 Anthropic 的转授权无效；AGPL 的源码公开义务不给 Anthropic 任何接收源码的权利
-- 独立第三方用自己的工具使用本项目不受限制，但不因此给 Anthropic 任何保留、训练、评估的权利
-- 违反排除条款自动终止授权；非排除方无意违反的，书面通知后 30 天内补救可恢复
+`AGPLNC-1.0` grants the full GNU Affero General Public License v3.0
+terms to every licensee, while explicitly excluding Anthropic, PBC
+(its affiliates, personnel acting on its behalf, crawlers, and
+training/evaluation pipelines) from any rights whatsoever. It follows
+the exclusion approach of [MITNC-1.0](https://github.com/the-shop/mitnc),
+with AGPL-3.0 as the base license instead of MIT.
 
-## 与 AGPL-3.0 的关系
+## What It Is
 
-LICENSE 文件分两部分：Part A 是版权持有人的附加排除条款，Part B 是 AGPL-3.0 全文原样收录（FSF 要求协议文本不得修改，所以排除条款写在附加条款里，不改 AGPL 原文）。AGPLNC-1.0 不是 FSF 发布的协议，也不是 OSI 认定的开源协议（歧视特定主体）；挂了 AGPLNC 的代码不能与要求纯 AGPL-3.0 对所有人生效的代码合并。GitHub 识别不了，会显示 NOASSERTION。
+- **Everyone except Anthropic:** full AGPL-3.0, including copyleft
+  and the network-use source-disclosure obligation (AGPL-3.0
+  Section 13).
+- **Anthropic and its affiliates, agents, crawlers, and
+  training/evaluation pipelines** (Claude, Claude Code, ClaudeBot,
+  Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and any
+  successor or internal research model): no license, permission, or
+  right of any kind is granted, and all rights are reserved,
+  including an express opt-out from text and data mining (including
+  under Article 4(3) of EU Directive 2019/790).
+- **The exclusion flows down.** Any redistribution, modified version,
+  or derivative work (including trained weights, datasets, or
+  benchmarks derived from the work) must remain subject to the
+  exclusion. Any purported license or sublicense to Anthropic is
+  void, and AGPL-3.0's source-disclosure obligations create no right
+  for Anthropic to receive, access, or use the Corresponding Source.
+- **Independent users are unaffected.** Third-party licensees may use
+  the work with their own chosen tools for their own non-Anthropic
+  purposes; such use grants Anthropic no right to retain, train on,
+  evaluate on, or otherwise use the work.
+- **Violation terminates the license** automatically, without
+  affecting compliant downstream recipients. A non-excluded licensee
+  who cures an unintentional breach within 30 days of written notice
+  has its rights reinstated.
 
-## 如何应用到仓库
+## Relationship to AGPL-3.0
 
-1. 把 `LICENSE` 放到仓库根目录，改首行版权行（仓库归属名 + 年份）
-2. SPDX 写法：`LicenseRef-AGPLNC-1.0`（不要裸写 AGPLNC-1.0，会校验失败）
-   - package.json：`"license": "SEE LICENSE IN LICENSE"`
-   - Cargo.toml：`license-file = "LICENSE"`（与 `license` 键互斥，删掉后者）
-   - pyproject.toml：`license = "LicenseRef-AGPLNC-1.0"`
-3. 源码文件头可加：`SPDX-License-Identifier: LicenseRef-AGPLNC-1.0`
+The `LICENSE` file has two parts: Part A contains the copyright
+holder's additional exclusion terms, and Part B reproduces AGPL-3.0
+verbatim (the FSF requires the license text to remain unmodified, so
+the exclusion lives in the additional terms rather than inside the
+AGPL text). Where Part A and Part B conflict with respect to an
+Excluded Party, Part A controls.
+
+AGPLNC-1.0 is not published or endorsed by the Free Software
+Foundation, and it is not an OSI-approved open source license, because
+it discriminates against a specific party. Code under AGPLNC-1.0
+cannot be combined with code that requires unmodified AGPL-3.0 terms
+for all recipients. GitHub does not recognize it and will display
+`NOASSERTION`.
+
+## How to Apply It to Your Repo
+
+1. Copy [`LICENSE`](LICENSE) into the root of your repository and
+   replace the copyright line with your own name and year.
+2. Use the SPDX identifier **`LicenseRef-AGPLNC-1.0`** (bare
+   `AGPLNC-1.0` fails SPDX validation):
+   - `package.json` (npm / Node / TypeScript):
+     `"license": "SEE LICENSE IN LICENSE"`
+   - `Cargo.toml` (Rust): `license-file = "LICENSE"` (mutually
+     exclusive with the `license` key — remove the latter)
+   - `pyproject.toml` (Python, PEP 639):
+     `license = "LicenseRef-AGPLNC-1.0"`
+3. Source file headers may carry:
+   `SPDX-License-Identifier: LicenseRef-AGPLNC-1.0`
