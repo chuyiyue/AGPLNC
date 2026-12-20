@@ -66,9 +66,7 @@ with AGPL-3.0 as the base license instead of MIT.
 
 The `LICENSE` file has two parts: Part A contains the copyright
 holder's additional exclusion terms, and Part B reproduces AGPL-3.0
-verbatim (the FSF requires the license text to remain unmodified, so
-the exclusion lives in the additional terms rather than inside the
-AGPL text). Where Part A and Part B conflict with respect to an
+with attribution lines removed. Where Part A and Part B conflict with respect to an
 Excluded Party, Part A controls.
 
 AGPLNC-1.1 is not published or endorsed by the Free Software
@@ -80,8 +78,8 @@ for all recipients. GitHub does not recognize it and will display
 
 ## How to Apply It to Your Repo
 
-1. Copy [`LICENSE`](LICENSE) into the root of your repository and
-   replace the copyright line with your own name and year.
+1. Copy [`LICENSE`](LICENSE) into the root of your repository. No
+   personal attribution is required.
 2. Use the SPDX identifier **`LicenseRef-AGPLNC-1.1`** (bare
    `AGPLNC-1.1` fails SPDX validation):
    - `package.json` (npm / Node / TypeScript):
