@@ -1,15 +1,15 @@
-# AGPL + NO CLAUDE License (AGPLNC-1.1)
+# AGPL-3.0 + NO CLAUDE License (AGPL-3.0-NC)
 
-[![License: AGPLNC-1.1](https://img.shields.io/badge/License-AGPLNC--1.1-red.svg)](LICENSE)
+[![License: AGPL-3.0-NC](https://img.shields.io/badge/License-AGPL--3.0--NC-red.svg)](LICENSE)
 
 **AGPL-3.0 terms for everyone — except Anthropic, PBC.**
 
-`AGPLNC-1.1` grants the full GNU Affero General Public License v3.0
+`AGPL-3.0-NC` grants the full GNU Affero General Public License v3.0
 terms to every licensee, while explicitly excluding Anthropic, PBC
 (its affiliates, personnel in any capacity, crawlers, and
 training/evaluation pipelines) from any rights whatsoever. It follows
 the exclusion approach of [MITNC-1.0](https://github.com/the-shop/mitnc),
-with AGPL-3.0 as the base license instead of MIT.
+with AGPL-3.0-only as the base license instead of MIT.
 
 ## What It Is
 
@@ -69,9 +69,9 @@ holder's additional exclusion terms, and Part B reproduces AGPL-3.0
 with attribution lines removed. Where Part A and Part B conflict with respect to an
 Excluded Party, Part A controls.
 
-AGPLNC-1.1 is not published or endorsed by the Free Software
+AGPL-3.0-NC is not published or endorsed by the Free Software
 Foundation, and it is not an OSI-approved open source license, because
-it discriminates against a specific party. Code under AGPLNC-1.1
+it discriminates against a specific party. Code under AGPL-3.0-NC
 cannot be combined with code that requires unmodified AGPL-3.0 terms
 for all recipients. GitHub does not recognize it and will display
 `NOASSERTION`.
@@ -80,13 +80,13 @@ for all recipients. GitHub does not recognize it and will display
 
 1. Copy [`LICENSE`](LICENSE) into the root of your repository. No
    personal attribution is required.
-2. Use the SPDX identifier **`LicenseRef-AGPLNC-1.1`** (bare
-   `AGPLNC-1.1` fails SPDX validation):
+2. Use the SPDX identifier **`LicenseRef-AGPL-3.0-NC`** (bare
+   `AGPL-3.0-NC` fails SPDX validation):
    - `package.json` (npm / Node / TypeScript):
      `"license": "SEE LICENSE IN LICENSE"`
    - `Cargo.toml` (Rust): `license-file = "LICENSE"` (mutually
      exclusive with the `license` key — remove the latter)
    - `pyproject.toml` (Python, PEP 639):
-     `license = "LicenseRef-AGPLNC-1.1"`
+     `license = "LicenseRef-AGPL-3.0-NC"`
 3. Source file headers may carry:
-   `SPDX-License-Identifier: LicenseRef-AGPLNC-1.1`
+   `SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC`
